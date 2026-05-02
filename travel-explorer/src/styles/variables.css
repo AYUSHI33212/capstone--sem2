@@ -1,0 +1,29 @@
+:root, [data-theme="light"] {
+  --bg: #f5f2eb;
+  --surface: #ffffff;
+  --text: #1a1614;
+  --muted: #6b6560;
+  --accent: #c17b3f;
+  --accent2: #2d5a4e;
+  --border: #e0d9d0;
+  --card-bg: #ffffff;
+  --hero-bg: #2d5a4e;
+  --tag-bg: #f0ece3;
+  --shimmer1: #e0d9d0;
+  --shimmer2: #eae6de;
+}
+
+[data-theme="dark"] {
+  --bg: #141210;
+  --surface: #1e1c19;
+  --text: #f0ece3;
+  --muted: #9b978f;
+  --accent: #d4924f;
+  --accent2: #4a8c78;
+  --border: #2e2b27;
+  --card-bg: #1e1c19;
+  --hero-bg: #1a2e28;
+  --tag-bg: #252320;
+  --shimmer1: #2e2b27;
+  --shimmer2: #3a3730;
+}
